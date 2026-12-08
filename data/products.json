@@ -1,0 +1,51 @@
+
+[
+    {
+        "id": "P01",
+        "name": "Foxtail Millet",
+        "category": "Millets",
+        "price": 120,
+        "image": "https://placehold.co/300x200?text=Foxtail+Millet",
+        "inStock": true
+    },
+    {
+        "id": "P02",
+        "name": "Little Millet",
+        "category": "Millets",
+        "price": 100,
+        "image": "https://placehold.co/300x200?text=Little+Millet",
+        "inStock": true
+    },
+    {
+        "id": "P03",
+        "name": "Groundnut Oil",
+        "category": "Oils",
+        "price": 320,
+        "image": "https://placehold.co/300x200?text=Groundnut+Oil",
+        "inStock": true
+    },
+    {
+        "id": "P04",
+        "name": "Turmeric Powder",
+        "category": "Spices",
+        "price": 110,
+        "image": "https://placehold.co/300x200?text=Turmeric+Powder",
+        "inStock": true
+    },
+    {
+        "id": "P05",
+        "name": "Ragi Cookies",
+        "category": "Snacks",
+        "price": 80,
+        "image": "https://placehold.co/300x200?text=Ragi+Cookies",
+        "inStock": true
+    },
+    {
+        "id": "P06",
+        "name": "Organic Jaggery",
+        "category": "Snacks",
+        "price": 90,
+        "image": "https://placehold.co/300x200?text=Organic+Jaggery",
+        "inStock": false
+    }
+]
